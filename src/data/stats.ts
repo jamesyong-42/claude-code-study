@@ -44,6 +44,16 @@ export const stats = {
     pluginsWithHooks: 5,
     sdkToolInterfaces: 45,
   },
+  lifecycle: {
+    approaches: 8,
+    hookEvents: 25,
+    cliFlags: 60,
+    pluginComponents: 5,
+    sdkLanguages: 2,
+    channelTypes: 3,
+    mcpSubcommands: 6,
+    ciTriggerPatterns: 8,
+  },
 };
 
 export const packageSizeBreakdown = [
@@ -124,4 +134,26 @@ export const hookEvents = [
   { event: "Stop", plugins: 2, pluginNames: "hookify, ralph-wiggum" },
   { event: "UserPromptSubmit", plugins: 1, pluginNames: "hookify" },
   { event: "SessionStart", plugins: 2, pluginNames: "explanatory-style, learning-style" },
+];
+
+export const lifecycleApproaches = [
+  { approach: "CLI Automation (-p)", complexity: "Low", language: "Bash/any", scope: "One-shot", streaming: true, structured: true },
+  { approach: "Agent SDK", complexity: "Medium", language: "Python, TS", scope: "Multi-turn", streaming: true, structured: true },
+  { approach: "Plugin System", complexity: "Medium-High", language: "Markdown + any", scope: "Session", streaming: false, structured: false },
+  { approach: "Hooks & Lifecycle", complexity: "Medium", language: "Shell, HTTP", scope: "Session", streaming: false, structured: true },
+  { approach: "Channels", complexity: "High", language: "TypeScript", scope: "Session", streaming: true, structured: true },
+  { approach: "MCP Integration", complexity: "Medium", language: "Any (MCP)", scope: "Session", streaming: false, structured: true },
+  { approach: "Config & File Watch", complexity: "Low", language: "JSON, Markdown", scope: "Persistent", streaming: false, structured: true },
+  { approach: "GitHub Actions/CI", complexity: "Medium", language: "YAML + any", scope: "Per-workflow", streaming: false, structured: true },
+];
+
+export const lifecycleComplexity = [
+  { name: "CLI Automation", complexity: 1 },
+  { name: "Config Watch", complexity: 1 },
+  { name: "Agent SDK", complexity: 2 },
+  { name: "Hooks", complexity: 2 },
+  { name: "MCP", complexity: 2 },
+  { name: "GitHub Actions", complexity: 2 },
+  { name: "Plugin System", complexity: 3 },
+  { name: "Channels", complexity: 4 },
 ];

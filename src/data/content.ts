@@ -60,4 +60,12 @@ export const phases: Omit<PhaseData, 'sections'>[] = [
     icon: 'Layers',
     description: 'End-to-end data flows, architectural decisions, and strategic analysis.',
   },
+  {
+    id: 'lifecycle',
+    title: 'Programmable Lifecycle Management',
+    shortTitle: 'Lifecycle',
+    phase: 'Phase 6',
+    icon: 'Workflow',
+    description: '8 approaches to programmatic control: CLI automation, Agent SDK, plugins, hooks, channels, MCP, config watching, and CI/CD orchestration.',
+  },
 ];

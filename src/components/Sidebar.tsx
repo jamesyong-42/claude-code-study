@@ -8,6 +8,7 @@ import {
   Layers,
   X,
   Terminal,
+  Workflow,
 } from 'lucide-react'
 
 interface SidebarProps {
@@ -55,6 +56,13 @@ const navItems = [
     icon: Layers,
     phase: 'Phase 5',
     sub: ['Executive Summary', 'Cross-Cutting Analysis'],
+  },
+  {
+    label: 'Lifecycle',
+    path: '/lifecycle',
+    icon: Workflow,
+    phase: 'Phase 6',
+    sub: ['Approaches Matrix', 'CLI Automation', 'Agent SDK', 'Plugin System', 'Hooks & Lifecycle', 'Channels', 'MCP Integration', 'Config & File Watch', 'GitHub Actions / CI'],
   },
 ]
 

@@ -1,6 +1,6 @@
 import {
   Package, Code2, Shield, Puzzle, Wrench, GitBranch,
-  Cpu, Globe, Terminal, Layers, Lock, Zap
+  Cpu, Globe, Terminal, Layers, Lock, Zap, Workflow
 } from 'lucide-react'
 import {
   PieChart, Pie, Cell, BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer,
@@ -254,6 +254,31 @@ export default function Dashboard() {
             </BarChart>
           </ResponsiveContainer>
         </ChartSection>
+      </div>
+
+      {/* Programmable Lifecycle Section */}
+      <div className="mt-8 rounded-xl border border-zinc-800 bg-zinc-900/30 p-6">
+        <div className="flex items-center gap-2 mb-4">
+          <Workflow className="h-5 w-5 text-emerald-400" />
+          <h2 className="text-lg font-bold text-zinc-100">Programmable Lifecycle</h2>
+          <span className="rounded bg-emerald-500/10 px-2 py-0.5 text-[10px] font-medium text-emerald-400">Phase 6</span>
+        </div>
+        <p className="text-sm text-zinc-400 mb-4">
+          Claude Code exposes 8 distinct approaches to programmatic lifecycle management, from simple CLI piping to full multi-agent orchestration via channels.
+        </p>
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {[
+            { title: '8 Approaches', desc: 'CLI automation, Agent SDK, plugins, hooks, channels, MCP, config watching, and CI/CD orchestration.' },
+            { title: '25 Hook Events', desc: 'Full lifecycle interception with PreToolUse, PostToolUse, Stop, SessionStart, ConfigChange, and 20 more events.' },
+            { title: '60+ CLI Flags', desc: 'Print mode, bare mode, stream-json, structured output via --json-schema, tool restrictions, and session management.' },
+            { title: '2 SDK Languages', desc: 'TypeScript (@anthropic-ai/claude-agent-sdk) and Python (claude-agent-sdk) with full streaming and tool approval callbacks.' },
+          ].map((item) => (
+            <div key={item.title} className="rounded-lg border border-zinc-800 bg-zinc-900/50 p-4">
+              <h3 className="text-sm font-semibold text-emerald-400">{item.title}</h3>
+              <p className="mt-1 text-xs leading-relaxed text-zinc-500">{item.desc}</p>
+            </div>
+          ))}
+        </div>
       </div>
 
       {/* Key Findings Section */}
