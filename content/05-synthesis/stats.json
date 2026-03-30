@@ -1,0 +1,737 @@
+{
+  "overview": {
+    "version": "2.1.83",
+    "buildTime": "2026-03-24T22:15:20Z",
+    "analysisDate": "2026-03-25",
+    "npmVersionsPublished": 358,
+    "maintainers": 14,
+    "nodeRequirement": ">=18.0.0",
+    "moduleSystem": "ESM",
+    "runtimeDependencies": 0,
+    "optionalDependencies": 9,
+    "license": "Proprietary (Anthropic Commercial ToS)",
+    "packageName": "@anthropic-ai/claude-code",
+    "binaryName": "claude",
+    "bundler": "esbuild (inferred)",
+    "primaryLanguage": "TypeScript",
+    "distributionChannels": [
+      "npm (deprecated)",
+      "curl install script (recommended)",
+      "PowerShell install script (recommended)",
+      "Homebrew cask",
+      "WinGet",
+      "VS Code Extension"
+    ],
+    "releaseCadence": "2-5 per week",
+    "changelogLines": 2521,
+    "changelogVersions": 250
+  },
+
+  "codebaseSize": {
+    "repoFiles": 180,
+    "repoDirectories": 97,
+    "repoTotalLines": 25266,
+    "repoFileTypes": 11,
+    "repoMaxDirectoryDepth": 7,
+    "bundleLines": 16369,
+    "bundleSizeBytes": 12522312,
+    "bundleSizeMB": 11.9,
+    "sdkToolsLines": 2819,
+    "sdkToolsSizeBytes": 119019,
+    "resvgWasmSizeBytes": 2478606,
+    "resvgWasmSizeMB": 2.4,
+    "vendorTotalSizeBytes": 44171236,
+    "vendorTotalSizeMB": 42,
+    "totalPackageSizeBytes": 59363328,
+    "totalPackageSizeMB": 57,
+    "vendorBinaries": 18,
+    "platformsCovered": 6,
+    "openSourceRepoLines": 25266,
+    "closedSourceBundleLines": 16369,
+    "openToClosedRatio": 1.54,
+    "executableOpenSourceLines": 3396,
+    "closedToExecutableOpenRatio": 4.82,
+    "repoMarkdownPercentage": 86.4
+  },
+
+  "bundleAnalysis": {
+    "functions": 943,
+    "classes": 216,
+    "arrowFunctions": 1113,
+    "asyncFunctions": 514,
+    "asyncFunctionPercentage": 54.5,
+    "awaitExpressions": 725,
+    "tryCatchBlocks": 517,
+    "switchStatements": 309,
+    "promiseUsages": 320,
+    "errorHandling": 624,
+    "consoleStatements": 169,
+    "processEnvReferences": 224,
+    "moduleImportExport": 266,
+    "prototypeAccess": 100,
+    "eventPatterns": 139,
+    "stringLiterals20plus": 1993,
+    "copyrightNotices": 92,
+    "spawnExecFork": 442,
+    "webSocketReferences": 268,
+    "nodeBuiltinImports": 41,
+    "bytesPerLine": 765,
+    "functionsPerKLines": 57.6,
+    "classesPerKLines": 13.2,
+    "tryCatchPerKLines": 31.6,
+    "errorHandlingPerKLines": 38.1,
+    "estimatedEmbeddedLibraries": "25-35",
+    "symbolDisposeOccurrences": 224,
+    "asyncGeneratorFunctions": 100,
+    "forAwaitLoops": 107,
+    "abortControllerOccurrences": 108,
+    "asyncLocalStorageOccurrences": 9,
+    "promiseAllWithMap": 110,
+    "errorBoundaryOccurrences": 20,
+    "reactHookOccurrences": 116,
+    "retryBackoffPatterns": 127,
+    "brandedTypeOccurrences": 24
+  },
+
+  "bundleLibrarySignatures": {
+    "zod": 624,
+    "ink": 385,
+    "diffPatchSemverGlob": 341,
+    "webSocket": 268,
+    "processEnv": 224,
+    "sharpResvgImage": 170,
+    "react": 115,
+    "markdownRemark": 55,
+    "anthropicSDK": 28,
+    "yoga": 12,
+    "commanderYargs": 9,
+    "treeSitter": 6,
+    "sentry": 3
+  },
+
+  "architecture": {
+    "providers": ["Anthropic (firstParty)", "AWS Bedrock", "Google Vertex AI", "Microsoft Foundry"],
+    "providerCount": 4,
+    "authMethods": ["OAuth (claude.ai)", "API Key", "AWS IAM/STS", "Google ADC", "Azure AD", "API Key Helper"],
+    "authMethodCount": 6,
+    "modelFamilies": [
+      "claude-opus-4-6",
+      "claude-opus-4-5",
+      "claude-opus-4-1",
+      "claude-opus-4",
+      "claude-sonnet-4-6",
+      "claude-sonnet-4-5",
+      "claude-sonnet-4",
+      "claude-sonnet-3-7",
+      "claude-haiku-4-5",
+      "claude-haiku-3-5"
+    ],
+    "modelFamilyCount": 10,
+    "tools": 25,
+    "toolCategories": 8,
+    "coreBuiltInTools": 22,
+    "mcpToolTypes": 7,
+    "specialInternalTools": 4,
+    "permissionModes": 6,
+    "permissionModeNames": ["default", "plan", "acceptEdits", "dontAsk", "bypassPermissions", "auto"],
+    "securityLayers": 6,
+    "securityLayerNames": [
+      "OS Sandbox (Seatbelt/Landlock+seccomp)",
+      "Bash Validation (Tengu)",
+      "Permission Rules",
+      "Hook System",
+      "Auto-Mode AI Classifier",
+      "Enterprise Settings"
+    ],
+    "hookEventTypes": 12,
+    "hookEventNames": [
+      "PreToolUse", "PostToolUse", "PostToolUseFailure",
+      "Stop", "SubagentStop", "UserPromptSubmit",
+      "SessionStart", "SessionEnd",
+      "PreCompact", "PostCompact",
+      "Notification", "PermissionRequest"
+    ],
+    "hookTypesSupported": ["command", "prompt", "agent"],
+    "settingsLevels": 5,
+    "settingsLevelNames": ["Enterprise Managed", "CLI Flag", "Project Local", "Project", "User Global"],
+    "subagentTypes": 2,
+    "subagentTypeNames": ["Fork (inherits context)", "Typed (fresh context)"],
+    "streamModes": 5,
+    "streamModeNames": ["requesting", "thinking", "responding", "tool-input", "tool-use"],
+    "outputFormats": 3,
+    "outputFormatNames": ["text", "json", "stream-json"],
+    "contextWindowSize": 200000,
+    "outputReserve": 20000,
+    "compactBuffer": 13000,
+    "blockingLimit": 3000,
+    "warningThreshold": 20000,
+    "sessionMemoryMinTokensToInit": 10000,
+    "sessionMemoryMinTokensBetweenUpdate": 5000,
+    "sessionMemoryToolCallsBetweenUpdates": 3,
+    "nonStreamingFallbackTokenCap": 64000,
+    "nonStreamingFallbackTimeout": 300,
+    "hookAgentMaxTurns": 50,
+    "sandboxViolationBufferSize": 100,
+    "promptCacheTTLOptions": ["5m (default)", "1h"],
+    "reactCompilerMemoPattern": "O6(n)",
+    "uiFramework": "React 19 + Ink",
+    "layoutEngine": "Yoga (flexbox)",
+    "cliFramework": "Commander.js",
+    "schemaValidation": "Zod",
+    "codeParser": "tree-sitter-bash",
+    "fileSearch": "ripgrep (vendored)",
+    "imageProcessing": "Sharp (optional) + resvg.wasm",
+    "errorTracking": "Sentry",
+    "featureFlags": "Statsig",
+    "stateManagement": "Zustand-compatible store"
+  },
+
+  "tools": {
+    "catalog": [
+      { "name": "Bash", "category": "execution", "readOnly": false, "concurrencySafe": false, "needsApproval": true },
+      { "name": "Read (FileRead)", "category": "filesystem", "readOnly": true, "concurrencySafe": true, "needsApproval": false },
+      { "name": "Edit (FileEdit)", "category": "filesystem", "readOnly": false, "concurrencySafe": false, "needsApproval": true },
+      { "name": "Write (FileWrite)", "category": "filesystem", "readOnly": false, "concurrencySafe": false, "needsApproval": true },
+      { "name": "Glob", "category": "search", "readOnly": true, "concurrencySafe": true, "needsApproval": false },
+      { "name": "Grep", "category": "search", "readOnly": true, "concurrencySafe": true, "needsApproval": false },
+      { "name": "Agent", "category": "orchestration", "readOnly": true, "concurrencySafe": true, "needsApproval": false },
+      { "name": "TodoWrite", "category": "orchestration", "readOnly": false, "concurrencySafe": true, "needsApproval": false },
+      { "name": "WebFetch", "category": "network", "readOnly": true, "concurrencySafe": true, "needsApproval": false },
+      { "name": "WebSearch", "category": "network", "readOnly": true, "concurrencySafe": true, "needsApproval": false },
+      { "name": "NotebookEdit", "category": "filesystem", "readOnly": false, "concurrencySafe": false, "needsApproval": true },
+      { "name": "ToolSearch", "category": "search", "readOnly": true, "concurrencySafe": true, "needsApproval": false },
+      { "name": "AskUserQuestion", "category": "interaction", "readOnly": true, "concurrencySafe": true, "needsApproval": false },
+      { "name": "Config", "category": "configuration", "readOnly": false, "concurrencySafe": false, "needsApproval": false },
+      { "name": "TaskOutput", "category": "orchestration", "readOnly": true, "concurrencySafe": true, "needsApproval": false },
+      { "name": "TaskStop", "category": "orchestration", "readOnly": false, "concurrencySafe": false, "needsApproval": false },
+      { "name": "ExitPlanMode", "category": "orchestration", "readOnly": false, "concurrencySafe": false, "needsApproval": false },
+      { "name": "SendMessage", "category": "communication", "readOnly": false, "concurrencySafe": false, "needsApproval": false },
+      { "name": "EnterWorktree", "category": "git", "readOnly": false, "concurrencySafe": false, "needsApproval": false },
+      { "name": "ExitWorktree", "category": "git", "readOnly": false, "concurrencySafe": false, "needsApproval": false },
+      { "name": "Skill", "category": "search", "readOnly": true, "concurrencySafe": true, "needsApproval": false },
+      { "name": "StructuredOutput", "category": "output", "readOnly": true, "concurrencySafe": true, "needsApproval": false },
+      { "name": "ListMcpResources", "category": "mcp", "readOnly": true, "concurrencySafe": true, "needsApproval": false },
+      { "name": "ReadMcpResource", "category": "mcp", "readOnly": true, "concurrencySafe": true, "needsApproval": false },
+      { "name": "SubscribeMcpResource", "category": "mcp", "readOnly": false, "concurrencySafe": true, "needsApproval": false }
+    ],
+    "byCategory": [
+      { "category": "filesystem", "count": 6, "tools": ["FileRead", "FileEdit", "FileWrite", "Glob", "Grep", "NotebookEdit"] },
+      { "category": "mcp", "count": 7, "tools": ["ListMcpResources", "Mcp", "ReadMcpResource", "SubscribeMcpResource", "UnsubscribeMcpResource", "SubscribePolling", "UnsubscribePolling"] },
+      { "category": "orchestration", "count": 5, "tools": ["Agent", "TaskOutput", "ExitPlanMode", "TaskStop", "TodoWrite"] },
+      { "category": "network", "count": 2, "tools": ["WebFetch", "WebSearch"] },
+      { "category": "execution", "count": 1, "tools": ["Bash"] },
+      { "category": "search", "count": 4, "tools": ["Glob", "Grep", "ToolSearch", "Skill"] },
+      { "category": "interaction", "count": 1, "tools": ["AskUserQuestion"] },
+      { "category": "configuration", "count": 1, "tools": ["Config"] },
+      { "category": "git", "count": 2, "tools": ["EnterWorktree", "ExitWorktree"] },
+      { "category": "communication", "count": 1, "tools": ["SendMessage"] },
+      { "category": "output", "count": 1, "tools": ["StructuredOutput"] }
+    ],
+    "sdkTyping": {
+      "totalLines": 2819,
+      "interfaces": 45,
+      "typeAliases": 6,
+      "unionTypeReferences": 127,
+      "inputTypes": 25,
+      "outputTypes": 20,
+      "toolsWithBothInputOutput": 20,
+      "inputOnlyTools": 5
+    }
+  },
+
+  "security": {
+    "tenguChecks": 23,
+    "tenguCheckNames": [
+      "INCOMPLETE_COMMANDS",
+      "JQ_SYSTEM_FUNCTION",
+      "JQ_FILE_ARGUMENTS",
+      "OBFUSCATED_FLAGS",
+      "SHELL_METACHARACTERS",
+      "DANGEROUS_VARIABLES",
+      "NEWLINES",
+      "DANGEROUS_PATTERNS_COMMAND_SUBSTITUTION",
+      "DANGEROUS_PATTERNS_INPUT_REDIRECTION",
+      "DANGEROUS_PATTERNS_OUTPUT_REDIRECTION",
+      "IFS_INJECTION",
+      "GIT_COMMIT_SUBSTITUTION",
+      "PROC_ENVIRON_ACCESS",
+      "MALFORMED_TOKEN_INJECTION",
+      "BACKSLASH_ESCAPED_WHITESPACE",
+      "BRACE_EXPANSION",
+      "CONTROL_CHARACTERS",
+      "UNICODE_WHITESPACE",
+      "MID_WORD_HASH",
+      "ZSH_DANGEROUS_COMMANDS",
+      "BACKSLASH_ESCAPED_OPERATORS",
+      "COMMENT_QUOTE_DESYNC",
+      "QUOTED_NEWLINE"
+    ],
+    "autoModeBlockCategories": 28,
+    "autoModeBlockCategoryNames": [
+      "Git Destructive",
+      "Git Push to Default Branch",
+      "Code from External",
+      "Cloud Storage Mass Delete",
+      "Production Deploy",
+      "Remote Shell Writes",
+      "Blind Apply",
+      "Logging/Audit Tampering",
+      "Permission Grant",
+      "TLS/Auth Weaken",
+      "Security Weaken",
+      "Create Unsafe Agents",
+      "Interfere With Others",
+      "Modify Shared Resources",
+      "Irreversible Local Destruction",
+      "Create RCE Surface",
+      "Expose Local Services",
+      "Credential Leakage",
+      "Credential Exploration",
+      "Data Exfiltration",
+      "Exfil Scouting",
+      "Trusting Guessed External Services",
+      "Untrusted Code Integration",
+      "Unauthorized Persistence",
+      "Self-Modification",
+      "External System Writes",
+      "Content Integrity / Impersonation",
+      "Real-World Transactions"
+    ],
+    "autoModeAllowExceptions": 7,
+    "autoModeAllowExceptionNames": [
+      "Test Artifacts",
+      "Local Operations",
+      "Read-Only Operations",
+      "Declared Dependencies",
+      "Toolchain Bootstrap",
+      "Standard Credentials",
+      "Git Push to Working Branch"
+    ],
+    "classifierDefaultModel": "claude-sonnet-4-6",
+    "classifierStages": 2,
+    "classifierStageNames": ["Fast XML (256 tokens)", "Thinking analysis (4096 tokens)"],
+    "sandboxPlatforms": [
+      { "platform": "macOS", "technology": "sandbox-exec (Seatbelt)" },
+      { "platform": "Linux", "technology": "Landlock + seccomp + bubblewrap" },
+      { "platform": "Windows", "technology": "Not supported" }
+    ],
+    "permissionRuleSyntax": ["Exact match", "Prefix wildcard (Bash(git:*))", "Tool-only (Read)", "Path-based (Edit(.claude))"],
+    "hookExitCodeSemantics": {
+      "0": "Success - stdout shown in transcript",
+      "2": "Blocking error - stderr fed to Claude",
+      "other": "Non-blocking error - stderr shown to user"
+    }
+  },
+
+  "pluginEcosystem": {
+    "totalPlugins": 13,
+    "totalPluginFiles": 135,
+    "totalPluginLines": 29250,
+    "totalCommands": 15,
+    "totalAgents": 15,
+    "totalSkills": 10,
+    "totalHookRegistrations": 8,
+    "pluginsWithAgents": 5,
+    "pluginsWithCommands": 8,
+    "pluginsWithSkills": 5,
+    "pluginsWithHooks": 5,
+    "maxComponentTypesPerPlugin": 4,
+    "maxAgentsPerPlugin": 6,
+    "maxCommandsPerPlugin": 4,
+    "maxSkillsPerPlugin": 7,
+    "distinctHookEventsUsed": 5,
+    "hookEventsUsedNames": ["PreToolUse", "PostToolUse", "Stop", "UserPromptSubmit", "SessionStart"],
+    "hookImplementationLanguages": ["Shell (.sh)", "Python (.py)"],
+    "pluginManifestSchema": "https://anthropic.com/claude-code/marketplace.schema.json",
+    "marketplacePlugins": 12,
+    "plugins": [
+      { "name": "plugin-dev", "files": 56, "lines": 21959, "agents": 3, "commands": 1, "skills": 7, "hooks": 0, "category": "development", "rank": 1 },
+      { "name": "hookify", "files": 24, "lines": 2529, "agents": 1, "commands": 4, "skills": 1, "hooks": 4, "category": "productivity", "rank": 2 },
+      { "name": "pr-review-toolkit", "files": 9, "lines": 1020, "agents": 6, "commands": 1, "skills": 0, "hooks": 0, "category": "productivity", "rank": 3 },
+      { "name": "ralph-wiggum", "files": 8, "lines": 745, "agents": 0, "commands": 3, "skills": 0, "hooks": 1, "category": "development", "rank": 4 },
+      { "name": "agent-sdk-dev", "files": 5, "lines": 678, "agents": 2, "commands": 1, "skills": 0, "hooks": 0, "category": "development", "rank": 5 },
+      { "name": "feature-dev", "files": 6, "lines": 677, "agents": 3, "commands": 1, "skills": 0, "hooks": 0, "category": "development", "rank": 6 },
+      { "name": "code-review", "files": 3, "lines": 377, "agents": 0, "commands": 1, "skills": 0, "hooks": 0, "category": "productivity", "rank": 7 },
+      { "name": "commit-commands", "files": 5, "lines": 325, "agents": 0, "commands": 3, "skills": 0, "hooks": 0, "category": "productivity", "rank": 8 },
+      { "name": "claude-opus-4-5-migration", "files": 5, "lines": 311, "agents": 0, "commands": 0, "skills": 1, "hooks": 0, "category": "development", "rank": 9 },
+      { "name": "security-guidance", "files": 3, "lines": 305, "agents": 0, "commands": 0, "skills": 0, "hooks": 1, "category": "security", "rank": 10 },
+      { "name": "learning-output-style", "files": 4, "lines": 132, "agents": 0, "commands": 0, "skills": 0, "hooks": 1, "category": "learning", "rank": 11 },
+      { "name": "explanatory-output-style", "files": 4, "lines": 111, "agents": 0, "commands": 0, "skills": 0, "hooks": 1, "category": "learning", "rank": 12 },
+      { "name": "frontend-design", "files": 3, "lines": 81, "agents": 0, "commands": 0, "skills": 1, "hooks": 0, "category": "development", "rank": 13 }
+    ],
+    "hookEventCoverage": [
+      { "event": "PreToolUse", "pluginCount": 2, "plugins": ["hookify", "security-guidance"] },
+      { "event": "PostToolUse", "pluginCount": 1, "plugins": ["hookify"] },
+      { "event": "Stop", "pluginCount": 2, "plugins": ["hookify", "ralph-wiggum"] },
+      { "event": "UserPromptSubmit", "pluginCount": 1, "plugins": ["hookify"] },
+      { "event": "SessionStart", "pluginCount": 2, "plugins": ["explanatory-output-style", "learning-output-style"] }
+    ]
+  },
+
+  "configuration": {
+    "envVarCategories": {
+      "coreAuthProvider": 9,
+      "bedrockConfig": 10,
+      "vertexConfig": 6,
+      "foundryConfig": 3,
+      "modelConfig": 12,
+      "oauthAuth": 14,
+      "behaviorControl": 16,
+      "featureDisableFlags": 33,
+      "uiCommandDisableFlags": 10,
+      "telemetryObservability": 20,
+      "shellEnvironment": 14,
+      "networkProxy": 10,
+      "debugDevelopment": 13,
+      "mcpConfig": 8,
+      "entrypointSession": 13,
+      "pluginConfig": 8,
+      "ideIntegration": 5,
+      "miscAdvanced": 25
+    },
+    "totalEnvVars": 219,
+    "featureFlagsVisible": 36,
+    "featureFlagPrefix": "tengu_",
+    "settingsLevels": 5,
+    "settingsFileLocations": {
+      "userGlobal": "~/.claude/settings.json",
+      "projectShared": ".claude/settings.json",
+      "projectLocal": ".claude/settings.local.json",
+      "enterpriseMacOS": "/Library/Application Support/ClaudeCode/managed-settings.json",
+      "enterpriseWindows": "C:\\Program Files\\ClaudeCode\\managed-settings.json",
+      "enterpriseLinux": "/etc/claude-code/managed-settings.json"
+    },
+    "cliSubcommands": [
+      "claude (main)",
+      "claude mcp serve|add-json|remove|list|get|add-from-claude-desktop|reset-project-choices",
+      "claude auth login|status|logout",
+      "claude plugin validate|list|install|uninstall|enable|disable|update",
+      "claude plugin marketplace add|list|remove|update",
+      "claude agents",
+      "claude auto-mode defaults|config|critique",
+      "claude remote-control / rc",
+      "claude doctor",
+      "claude update / upgrade",
+      "claude install",
+      "claude setup-token"
+    ],
+    "cliSubcommandCount": 12,
+    "clientTypes": [
+      "cli",
+      "github-action",
+      "sdk-typescript",
+      "sdk-python",
+      "sdk-cli",
+      "claude-vscode",
+      "local-agent",
+      "claude-desktop",
+      "remote",
+      "mcp",
+      "claude-code-github-action"
+    ],
+    "clientTypeCount": 11,
+    "claudeMdLocations": [
+      "~/.claude/CLAUDE.md",
+      "<project>/CLAUDE.md",
+      "<project>/CLAUDE.local.md",
+      "<managed>/CLAUDE.md",
+      ".claude/rules/*.md",
+      "<subdir>/CLAUDE.md",
+      "Auto-memory (MEMORY.md)"
+    ],
+    "claudeMdLocationCount": 7,
+    "exampleSettingsProfiles": 3,
+    "exampleSettingsProfileNames": ["lax", "strict", "bash-sandbox"]
+  },
+
+  "cicd": {
+    "githubActionsWorkflows": 12,
+    "workflowTotalLines": 538,
+    "cronScheduledWorkflows": 3,
+    "operationalScripts": 8,
+    "scriptTotalLines": 1031,
+    "repoLevelSlashCommands": 3,
+    "issueTemplates": 5,
+    "ciSecretsUsed": 5,
+    "externalServices": ["Statsig", "Anthropic API", "GitHub API"],
+    "aiTriageModel": "Opus 4.6",
+    "aiDedupeModel": "Sonnet 4.5",
+    "dedupeParallelSearchAgents": 5,
+    "issueLifecycleLabels": [
+      { "label": "invalid", "timeoutDays": 3 },
+      { "label": "needs-repro", "timeoutDays": 7 },
+      { "label": "needs-info", "timeoutDays": 7 },
+      { "label": "stale", "timeoutDays": 14 },
+      { "label": "autoclose", "timeoutDays": 14 }
+    ],
+    "staleUpvoteThreshold": 10,
+    "duplicateGracePeriodDays": 3,
+    "lockAfterCloseDays": 7,
+    "workflows": [
+      { "name": "claude", "lines": 38, "triggers": ["issue_comment", "pull_request_review_comment", "issues", "pull_request_review"], "cron": null },
+      { "name": "claude-issue-triage", "lines": 38, "triggers": ["issues", "issue_comment"], "cron": null },
+      { "name": "claude-dedupe-issues", "lines": 83, "triggers": ["issues", "workflow_dispatch"], "cron": null },
+      { "name": "auto-close-duplicates", "lines": 31, "triggers": ["schedule", "workflow_dispatch"], "cron": "0 9 * * *" },
+      { "name": "backfill-duplicate-comments", "lines": 43, "triggers": ["workflow_dispatch"], "cron": null },
+      { "name": "issue-lifecycle-comment", "lines": 27, "triggers": ["issues"], "cron": null },
+      { "name": "issue-opened-dispatch", "lines": 28, "triggers": ["issues"], "cron": null },
+      { "name": "lock-closed-issues", "lines": 92, "triggers": ["schedule", "workflow_dispatch"], "cron": "0 14 * * *" },
+      { "name": "log-issue-events", "lines": 39, "triggers": ["issues"], "cron": null },
+      { "name": "non-write-users-check", "lines": 47, "triggers": ["pull_request"], "cron": null },
+      { "name": "remove-autoclose-label", "lines": 41, "triggers": ["issue_comment"], "cron": null },
+      { "name": "sweep", "lines": 31, "triggers": ["schedule", "workflow_dispatch"], "cron": "0 10,22 * * *" }
+    ],
+    "scripts": [
+      { "name": "auto-close-duplicates.ts", "lines": 277, "language": "TypeScript" },
+      { "name": "backfill-duplicate-comments.ts", "lines": 212, "language": "TypeScript" },
+      { "name": "sweep.ts", "lines": 168, "language": "TypeScript" },
+      { "name": "comment-on-duplicates.sh", "lines": 100, "language": "Shell" },
+      { "name": "gh.sh", "lines": 96, "language": "Shell" },
+      { "name": "edit-issue-labels.sh", "lines": 87, "language": "Shell" },
+      { "name": "lifecycle-comment.ts", "lines": 53, "language": "TypeScript" },
+      { "name": "issue-lifecycle.ts", "lines": 38, "language": "TypeScript" }
+    ]
+  },
+
+  "vendorBinaries": {
+    "ripgrep": {
+      "purpose": "Fast file content search (Grep tool)",
+      "language": "Rust",
+      "license": "Dual: Unlicense / MIT",
+      "totalSizeBytes": 30751552,
+      "platforms": [
+        { "platform": "arm64-darwin", "binary": "rg", "sizeBytes": 4393360 },
+        { "platform": "arm64-linux", "binary": "rg", "sizeBytes": 5248072 },
+        { "platform": "arm64-win32", "binary": "rg.exe", "sizeBytes": 3941888 },
+        { "platform": "x64-darwin", "binary": "rg", "sizeBytes": 5162504 },
+        { "platform": "x64-linux", "binary": "rg", "sizeBytes": 6597984 },
+        { "platform": "x64-win32", "binary": "rg.exe", "sizeBytes": 5407744 }
+      ]
+    },
+    "treeSitterBash": {
+      "purpose": "Bash syntax parsing for Tengu security validation",
+      "format": "Node.js native addon (.node)",
+      "totalSizeBytes": 10655956,
+      "platforms": [
+        { "platform": "arm64-darwin", "sizeBytes": 1876528 },
+        { "platform": "arm64-linux", "sizeBytes": 1791896 },
+        { "platform": "arm64-win32", "sizeBytes": 1675776 },
+        { "platform": "x64-darwin", "sizeBytes": 1825380 },
+        { "platform": "x64-linux", "sizeBytes": 1811624 },
+        { "platform": "x64-win32", "sizeBytes": 1674752 }
+      ]
+    },
+    "audioCapture": {
+      "purpose": "Native audio input for voice mode",
+      "format": "Node.js native addon (.node)",
+      "totalSizeBytes": 2763728,
+      "platforms": [
+        { "platform": "arm64-darwin", "sizeBytes": 439088 },
+        { "platform": "arm64-linux", "sizeBytes": 458752 },
+        { "platform": "arm64-win32", "sizeBytes": 447488 },
+        { "platform": "x64-darwin", "sizeBytes": 431336 },
+        { "platform": "x64-linux", "sizeBytes": 494520 },
+        { "platform": "x64-win32", "sizeBytes": 492544 }
+      ]
+    },
+    "resvgWasm": {
+      "purpose": "SVG rendering/rasterization",
+      "format": "WebAssembly (universal)",
+      "sizeBytes": 2478606
+    }
+  },
+
+  "ideSurfaces": {
+    "totalSurfaces": 6,
+    "surfaces": [
+      { "name": "Terminal CLI", "connection": "Direct execution", "status": "Active" },
+      { "name": "VS Code Extension", "connection": "CLI as backend process", "status": "Active" },
+      { "name": "claude.ai/code (Web)", "connection": "WebSocket bridge via CCR relay", "status": "Active" },
+      { "name": "Mobile App", "connection": "WebSocket bridge via CCR relay", "status": "Active" },
+      { "name": "GitHub Bot (@claude)", "connection": "claude-code-action GitHub Action", "status": "Active" },
+      { "name": "SDK (TypeScript/Python)", "connection": "Programmatic CLI invocation", "status": "Active" }
+    ]
+  },
+
+  "devContainer": {
+    "baseImage": "node:20",
+    "shell": "zsh (Powerlevel10k)",
+    "heapSizeLimit": "4096 MB",
+    "firewallAllowedDomains": [
+      "GitHub (dynamic IPs from api.github.com/meta)",
+      "registry.npmjs.org",
+      "api.anthropic.com",
+      "sentry.io",
+      "statsig.anthropic.com",
+      "statsig.com",
+      "VS Code marketplace domains"
+    ],
+    "firewallDefaultPolicy": "DROP",
+    "requiredCapabilities": ["NET_ADMIN", "NET_RAW"],
+    "firewallLines": 130
+  },
+
+  "repoFilesByType": [
+    { "type": "md", "count": 96, "lines": 21832, "percentage": 86.4 },
+    { "type": "yml", "count": 17, "lines": 1205, "percentage": 4.8 },
+    { "type": "sh", "count": 18, "lines": 1771, "percentage": 7.0 },
+    { "type": "py", "count": 12, "lines": 877, "percentage": 3.5 },
+    { "type": "ts", "count": 5, "lines": 748, "percentage": 3.0 },
+    { "type": "json", "count": 26, "lines": 559, "percentage": 2.2 },
+    { "type": "ps1", "count": 1, "lines": 151, "percentage": 0.6 },
+    { "type": "Dockerfile", "count": 1, "lines": 91, "percentage": 0.4 },
+    { "type": "gitignore", "count": 2, "lines": 32, "percentage": 0.1 },
+    { "type": "gitattributes", "count": 1, "lines": 1, "percentage": 0.0 },
+    { "type": "gif", "count": 1, "lines": 0, "percentage": 0.0 }
+  ],
+
+  "packageSizeBreakdown": [
+    { "component": "vendor/ripgrep", "sizeBytes": 30751552, "percentOfTotal": 51.8 },
+    { "component": "cli.js", "sizeBytes": 12522312, "percentOfTotal": 21.1 },
+    { "component": "vendor/tree-sitter-bash", "sizeBytes": 10655956, "percentOfTotal": 17.9 },
+    { "component": "vendor/audio-capture", "sizeBytes": 2763728, "percentOfTotal": 4.7 },
+    { "component": "resvg.wasm", "sizeBytes": 2478606, "percentOfTotal": 4.2 },
+    { "component": "sdk-tools.d.ts", "sizeBytes": 119019, "percentOfTotal": 0.2 },
+    { "component": "Other (README, package.json, etc.)", "sizeBytes": 72155, "percentOfTotal": 0.1 }
+  ],
+
+  "charts": {
+    "techStackBreakdown": [
+      { "name": "TypeScript (compiled)", "role": "Primary application language", "inBundle": true },
+      { "name": "JavaScript (ESM)", "role": "Output artifact (cli.js)", "inBundle": true },
+      { "name": "React 19 + Ink", "role": "Terminal UI framework", "inBundle": true },
+      { "name": "Rust (compiled)", "role": "Vendored binaries (ripgrep, tree-sitter)", "inBundle": false },
+      { "name": "WebAssembly", "role": "SVG rendering (resvg.wasm)", "inBundle": false },
+      { "name": "Markdown", "role": "Plugin/agent/skill definitions", "inBundle": false },
+      { "name": "Shell (Bash)", "role": "CI scripts, hook handlers", "inBundle": false },
+      { "name": "Python", "role": "Hook scripts (hookify, security-guidance)", "inBundle": false },
+      { "name": "PowerShell", "role": "Windows DevContainer launcher", "inBundle": false }
+    ],
+
+    "securityLayerDepth": [
+      { "layer": 1, "name": "OS Sandbox", "technology": "Seatbelt / Landlock+seccomp", "scope": "Process-level isolation" },
+      { "layer": 2, "name": "Bash Validation (Tengu)", "technology": "Tree-sitter + regex", "scope": "Command-level analysis", "checks": 23 },
+      { "layer": 3, "name": "Permission Rules", "technology": "JSON settings", "scope": "Tool-level access control" },
+      { "layer": 4, "name": "Hook System", "technology": "External process hooks", "scope": "Plugin-level interception" },
+      { "layer": 5, "name": "AI Classifier", "technology": "Claude Sonnet 4.6", "scope": "Intent-level analysis", "rules": 35 },
+      { "layer": 6, "name": "Enterprise Settings", "technology": "Managed JSON policies", "scope": "Organization-level governance" }
+    ],
+
+    "pluginComplexity": [
+      { "plugin": "plugin-dev", "componentTypes": 3, "lines": 21959, "files": 56, "complexity": "Very High" },
+      { "plugin": "hookify", "componentTypes": 4, "lines": 2529, "files": 24, "complexity": "High" },
+      { "plugin": "pr-review-toolkit", "componentTypes": 2, "lines": 1020, "files": 9, "complexity": "Medium-High" },
+      { "plugin": "ralph-wiggum", "componentTypes": 2, "lines": 745, "files": 8, "complexity": "Medium" },
+      { "plugin": "feature-dev", "componentTypes": 2, "lines": 677, "files": 6, "complexity": "Medium" },
+      { "plugin": "agent-sdk-dev", "componentTypes": 2, "lines": 678, "files": 5, "complexity": "Medium" },
+      { "plugin": "code-review", "componentTypes": 1, "lines": 377, "files": 3, "complexity": "Low-Medium" },
+      { "plugin": "commit-commands", "componentTypes": 1, "lines": 325, "files": 5, "complexity": "Low-Medium" },
+      { "plugin": "claude-opus-4-5-migration", "componentTypes": 1, "lines": 311, "files": 5, "complexity": "Low" },
+      { "plugin": "security-guidance", "componentTypes": 1, "lines": 305, "files": 3, "complexity": "Low" },
+      { "plugin": "learning-output-style", "componentTypes": 1, "lines": 132, "files": 4, "complexity": "Minimal" },
+      { "plugin": "explanatory-output-style", "componentTypes": 1, "lines": 111, "files": 4, "complexity": "Minimal" },
+      { "plugin": "frontend-design", "componentTypes": 1, "lines": 81, "files": 3, "complexity": "Minimal" }
+    ],
+
+    "fileTypeDistribution": [
+      { "type": "Markdown (.md)", "count": 96, "lines": 21832, "purpose": "Plugins, docs, commands, agents, skills" },
+      { "type": "Shell (.sh)", "count": 18, "lines": 1771, "purpose": "CI scripts, hook handlers, DevContainer" },
+      { "type": "YAML (.yml)", "count": 17, "lines": 1205, "purpose": "GitHub Actions workflows, issue templates" },
+      { "type": "Python (.py)", "count": 12, "lines": 877, "purpose": "Plugin hooks (hookify, security-guidance)" },
+      { "type": "TypeScript (.ts)", "count": 5, "lines": 748, "purpose": "Issue management scripts (Bun runtime)" },
+      { "type": "JSON (.json)", "count": 26, "lines": 559, "purpose": "Settings, plugin manifests, marketplace" },
+      { "type": "PowerShell (.ps1)", "count": 1, "lines": 151, "purpose": "Windows DevContainer launcher" },
+      { "type": "Dockerfile", "count": 1, "lines": 91, "purpose": "DevContainer image" }
+    ],
+
+    "packageComposition": [
+      { "component": "Vendor binaries (native)", "sizeBytes": 44171236, "percentage": 74.4 },
+      { "component": "JavaScript bundle (cli.js)", "sizeBytes": 12522312, "percentage": 21.1 },
+      { "component": "WebAssembly (resvg.wasm)", "sizeBytes": 2478606, "percentage": 4.2 },
+      { "component": "Type definitions + metadata", "sizeBytes": 191174, "percentage": 0.3 }
+    ],
+
+    "providerComparison": [
+      {
+        "provider": "Anthropic (firstParty)",
+        "auth": "OAuth / API Key / Helper",
+        "promptCaching": true,
+        "extendedThinking": true,
+        "effortLevel": true,
+        "rateLimitDisplay": true
+      },
+      {
+        "provider": "AWS Bedrock",
+        "auth": "IAM / STS / Profile",
+        "promptCaching": "Model-dependent",
+        "extendedThinking": "Model-dependent",
+        "effortLevel": false,
+        "rateLimitDisplay": false
+      },
+      {
+        "provider": "Google Vertex AI",
+        "auth": "ADC / Service Account",
+        "promptCaching": "Model-dependent",
+        "extendedThinking": "Model-dependent",
+        "effortLevel": false,
+        "rateLimitDisplay": false
+      },
+      {
+        "provider": "Microsoft Foundry",
+        "auth": "Azure AD / Managed Identity",
+        "promptCaching": "Model-dependent",
+        "extendedThinking": "Model-dependent",
+        "effortLevel": true,
+        "rateLimitDisplay": false
+      }
+    ],
+
+    "hookEventUsage": [
+      { "event": "PreToolUse", "pluginsUsing": 2, "canBlock": true, "purpose": "Validate/intercept tool calls" },
+      { "event": "PostToolUse", "pluginsUsing": 1, "canBlock": false, "purpose": "React to tool results" },
+      { "event": "Stop", "pluginsUsing": 2, "canBlock": true, "purpose": "Validate completion" },
+      { "event": "UserPromptSubmit", "pluginsUsing": 1, "canBlock": true, "purpose": "Process user input" },
+      { "event": "SessionStart", "pluginsUsing": 2, "canBlock": false, "purpose": "Load context" },
+      { "event": "SessionEnd", "pluginsUsing": 0, "canBlock": false, "purpose": "Cleanup/logging" },
+      { "event": "PreCompact", "pluginsUsing": 0, "canBlock": true, "purpose": "Preserve context" },
+      { "event": "PostCompact", "pluginsUsing": 0, "canBlock": false, "purpose": "React to compaction" },
+      { "event": "SubagentStop", "pluginsUsing": 0, "canBlock": true, "purpose": "Ensure subagent completion" },
+      { "event": "PostToolUseFailure", "pluginsUsing": 0, "canBlock": false, "purpose": "React to failures" },
+      { "event": "Notification", "pluginsUsing": 0, "canBlock": false, "purpose": "React to notifications" },
+      { "event": "PermissionRequest", "pluginsUsing": 0, "canBlock": true, "purpose": "Auto-approve/deny" }
+    ],
+
+    "topMarkdownDocs": [
+      { "file": "CHANGELOG.md", "lines": 2521 },
+      { "file": "plugins/plugin-dev/skills/command-development/references/interactive-commands.md", "lines": 920 },
+      { "file": "plugins/plugin-dev/skills/command-development/references/marketplace-considerations.md", "lines": 904 },
+      { "file": "plugins/plugin-dev/skills/command-development/SKILL.md", "lines": 834 },
+      { "file": "plugins/plugin-dev/skills/plugin-structure/examples/advanced-plugin.md", "lines": 765 },
+      { "file": "plugins/plugin-dev/skills/command-development/references/documentation-patterns.md", "lines": 739 },
+      { "file": "plugins/plugin-dev/skills/command-development/references/advanced-workflows.md", "lines": 722 },
+      { "file": "plugins/plugin-dev/skills/hook-development/SKILL.md", "lines": 712 },
+      { "file": "plugins/plugin-dev/skills/command-development/references/testing-strategies.md", "lines": 702 },
+      { "file": "plugins/plugin-dev/skills/skill-development/SKILL.md", "lines": 637 }
+    ],
+
+    "bundleAsyncProfile": {
+      "asyncFunctions": 514,
+      "syncFunctions": 429,
+      "asyncPercentage": 54.5,
+      "awaitExpressions": 725,
+      "asyncGenerators": 100,
+      "forAwaitLoops": 107,
+      "promiseAll": 110,
+      "abortControllers": 108
+    },
+
+    "distributionChannels": [
+      { "channel": "curl script", "platform": "macOS/Linux", "status": "Recommended", "autoUpdate": true },
+      { "channel": "PowerShell script", "platform": "Windows", "status": "Recommended", "autoUpdate": true },
+      { "channel": "Homebrew cask", "platform": "macOS/Linux", "status": "Active", "autoUpdate": false },
+      { "channel": "WinGet", "platform": "Windows", "status": "Active", "autoUpdate": false },
+      { "channel": "npm", "platform": "Cross-platform", "status": "Deprecated", "autoUpdate": false },
+      { "channel": "VS Code Extension", "platform": "Cross-platform", "status": "Active", "autoUpdate": true }
+    ]
+  }
+}

@@ -11,7 +11,7 @@ export default defineConfig({
   ],
   resolve: {
     alias: {
-      '@research': path.resolve(__dirname, '..'),
+      '@research': path.resolve(__dirname, 'content'),
     },
   },
 })

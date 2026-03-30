@@ -1,0 +1,384 @@
+{
+  "repoFilesByType": [
+    { "type": "md", "count": 96, "lines": 21832 },
+    { "type": "json", "count": 26, "lines": 559 },
+    { "type": "yml", "count": 17, "lines": 1205 },
+    { "type": "sh", "count": 18, "lines": 1771 },
+    { "type": "py", "count": 12, "lines": 877 },
+    { "type": "ts", "count": 5, "lines": 748 },
+    { "type": "ps1", "count": 1, "lines": 151 },
+    { "type": "Dockerfile", "count": 1, "lines": 91 },
+    { "type": "gif", "count": 1, "lines": 0 },
+    { "type": "gitignore", "count": 2, "lines": 32 },
+    { "type": "gitattributes", "count": 1, "lines": 1 }
+  ],
+  "pluginMetrics": [
+    {
+      "name": "plugin-dev",
+      "files": 56,
+      "lines": 21959,
+      "agents": 3,
+      "commands": 1,
+      "skills": 7,
+      "hooks": 0,
+      "hasHooksJson": false
+    },
+    {
+      "name": "hookify",
+      "files": 24,
+      "lines": 2529,
+      "agents": 1,
+      "commands": 4,
+      "skills": 1,
+      "hooks": 4,
+      "hasHooksJson": true
+    },
+    {
+      "name": "pr-review-toolkit",
+      "files": 9,
+      "lines": 1020,
+      "agents": 6,
+      "commands": 1,
+      "skills": 0,
+      "hooks": 0,
+      "hasHooksJson": false
+    },
+    {
+      "name": "ralph-wiggum",
+      "files": 8,
+      "lines": 745,
+      "agents": 0,
+      "commands": 3,
+      "skills": 0,
+      "hooks": 1,
+      "hasHooksJson": true
+    },
+    {
+      "name": "feature-dev",
+      "files": 6,
+      "lines": 677,
+      "agents": 3,
+      "commands": 1,
+      "skills": 0,
+      "hooks": 0,
+      "hasHooksJson": false
+    },
+    {
+      "name": "agent-sdk-dev",
+      "files": 5,
+      "lines": 678,
+      "agents": 2,
+      "commands": 1,
+      "skills": 0,
+      "hooks": 0,
+      "hasHooksJson": false
+    },
+    {
+      "name": "code-review",
+      "files": 3,
+      "lines": 377,
+      "agents": 0,
+      "commands": 1,
+      "skills": 0,
+      "hooks": 0,
+      "hasHooksJson": false
+    },
+    {
+      "name": "commit-commands",
+      "files": 5,
+      "lines": 325,
+      "agents": 0,
+      "commands": 3,
+      "skills": 0,
+      "hooks": 0,
+      "hasHooksJson": false
+    },
+    {
+      "name": "claude-opus-4-5-migration",
+      "files": 5,
+      "lines": 311,
+      "agents": 0,
+      "commands": 0,
+      "skills": 1,
+      "hooks": 0,
+      "hasHooksJson": false
+    },
+    {
+      "name": "security-guidance",
+      "files": 3,
+      "lines": 305,
+      "agents": 0,
+      "commands": 0,
+      "skills": 0,
+      "hooks": 1,
+      "hasHooksJson": true
+    },
+    {
+      "name": "learning-output-style",
+      "files": 4,
+      "lines": 132,
+      "agents": 0,
+      "commands": 0,
+      "skills": 0,
+      "hooks": 1,
+      "hasHooksJson": true
+    },
+    {
+      "name": "explanatory-output-style",
+      "files": 4,
+      "lines": 111,
+      "agents": 0,
+      "commands": 0,
+      "skills": 0,
+      "hooks": 1,
+      "hasHooksJson": true
+    },
+    {
+      "name": "frontend-design",
+      "files": 3,
+      "lines": 81,
+      "agents": 0,
+      "commands": 0,
+      "skills": 1,
+      "hooks": 0,
+      "hasHooksJson": false
+    }
+  ],
+  "packageSizeBreakdown": [
+    { "component": "cli.js", "sizeBytes": 12522312, "lines": 16369 },
+    { "component": "resvg.wasm", "sizeBytes": 2478606, "lines": null },
+    { "component": "sdk-tools.d.ts", "sizeBytes": 119019, "lines": 2819 },
+    { "component": "README.md", "sizeBytes": 2037, "lines": 43 },
+    { "component": "package.json", "sizeBytes": 1242, "lines": 33 },
+    { "component": "bun.lock", "sizeBytes": 596, "lines": 21 },
+    { "component": "LICENSE.md", "sizeBytes": 147, "lines": 1 },
+    { "component": "vendor/ripgrep (6 binaries)", "sizeBytes": 30751552, "lines": null },
+    { "component": "vendor/tree-sitter-bash (6 binaries)", "sizeBytes": 10655956, "lines": null },
+    { "component": "vendor/audio-capture (6 binaries)", "sizeBytes": 2763728, "lines": null },
+    { "component": "vendor/ripgrep/COPYING", "sizeBytes": 100, "lines": 3 }
+  ],
+  "platformMatrix": [
+    {
+      "binary": "ripgrep",
+      "platforms": [
+        { "platform": "arm64-darwin", "sizeBytes": 4393360 },
+        { "platform": "arm64-linux", "sizeBytes": 5248072 },
+        { "platform": "arm64-win32", "sizeBytes": 3941888 },
+        { "platform": "x64-darwin", "sizeBytes": 5162504 },
+        { "platform": "x64-linux", "sizeBytes": 6597984 },
+        { "platform": "x64-win32", "sizeBytes": 5407744 }
+      ]
+    },
+    {
+      "binary": "tree-sitter-bash",
+      "platforms": [
+        { "platform": "arm64-darwin", "sizeBytes": 1876528 },
+        { "platform": "arm64-linux", "sizeBytes": 1791896 },
+        { "platform": "arm64-win32", "sizeBytes": 1675776 },
+        { "platform": "x64-darwin", "sizeBytes": 1825380 },
+        { "platform": "x64-linux", "sizeBytes": 1811624 },
+        { "platform": "x64-win32", "sizeBytes": 1674752 }
+      ]
+    },
+    {
+      "binary": "audio-capture",
+      "platforms": [
+        { "platform": "arm64-darwin", "sizeBytes": 439088 },
+        { "platform": "arm64-linux", "sizeBytes": 458752 },
+        { "platform": "arm64-win32", "sizeBytes": 447488 },
+        { "platform": "x64-darwin", "sizeBytes": 431336 },
+        { "platform": "x64-linux", "sizeBytes": 494520 },
+        { "platform": "x64-win32", "sizeBytes": 492544 }
+      ]
+    }
+  ],
+  "toolCatalog": [
+    { "name": "Agent", "category": "orchestration", "hasInput": true, "hasOutput": true },
+    { "name": "Bash", "category": "execution", "hasInput": true, "hasOutput": true },
+    { "name": "TaskOutput", "category": "orchestration", "hasInput": true, "hasOutput": false },
+    { "name": "ExitPlanMode", "category": "orchestration", "hasInput": true, "hasOutput": true },
+    { "name": "FileEdit", "category": "filesystem", "hasInput": true, "hasOutput": true },
+    { "name": "FileRead", "category": "filesystem", "hasInput": true, "hasOutput": false },
+    { "name": "FileWrite", "category": "filesystem", "hasInput": true, "hasOutput": true },
+    { "name": "Glob", "category": "filesystem", "hasInput": true, "hasOutput": true },
+    { "name": "Grep", "category": "filesystem", "hasInput": true, "hasOutput": true },
+    { "name": "TaskStop", "category": "orchestration", "hasInput": true, "hasOutput": true },
+    { "name": "ListMcpResources", "category": "mcp", "hasInput": true, "hasOutput": false },
+    { "name": "Mcp", "category": "mcp", "hasInput": true, "hasOutput": false },
+    { "name": "NotebookEdit", "category": "filesystem", "hasInput": true, "hasOutput": true },
+    { "name": "ReadMcpResource", "category": "mcp", "hasInput": true, "hasOutput": true },
+    { "name": "SubscribeMcpResource", "category": "mcp", "hasInput": true, "hasOutput": true },
+    { "name": "UnsubscribeMcpResource", "category": "mcp", "hasInput": true, "hasOutput": true },
+    { "name": "SubscribePolling", "category": "mcp", "hasInput": true, "hasOutput": true },
+    { "name": "UnsubscribePolling", "category": "mcp", "hasInput": true, "hasOutput": true },
+    { "name": "TodoWrite", "category": "orchestration", "hasInput": true, "hasOutput": true },
+    { "name": "WebFetch", "category": "network", "hasInput": true, "hasOutput": true },
+    { "name": "WebSearch", "category": "network", "hasInput": true, "hasOutput": true },
+    { "name": "AskUserQuestion", "category": "interaction", "hasInput": true, "hasOutput": true },
+    { "name": "Config", "category": "configuration", "hasInput": true, "hasOutput": true },
+    { "name": "EnterWorktree", "category": "git", "hasInput": true, "hasOutput": true },
+    { "name": "ExitWorktree", "category": "git", "hasInput": true, "hasOutput": true }
+  ],
+  "toolsByCategory": [
+    { "category": "filesystem", "count": 5, "tools": ["FileEdit", "FileRead", "FileWrite", "Glob", "Grep", "NotebookEdit"] },
+    { "category": "mcp", "count": 6, "tools": ["ListMcpResources", "Mcp", "ReadMcpResource", "SubscribeMcpResource", "UnsubscribeMcpResource", "SubscribePolling", "UnsubscribePolling"] },
+    { "category": "orchestration", "count": 4, "tools": ["Agent", "TaskOutput", "ExitPlanMode", "TaskStop", "TodoWrite"] },
+    { "category": "network", "count": 2, "tools": ["WebFetch", "WebSearch"] },
+    { "category": "execution", "count": 1, "tools": ["Bash"] },
+    { "category": "interaction", "count": 1, "tools": ["AskUserQuestion"] },
+    { "category": "configuration", "count": 1, "tools": ["Config"] },
+    { "category": "git", "count": 2, "tools": ["EnterWorktree", "ExitWorktree"] }
+  ],
+  "bundleEstimates": {
+    "functions": 943,
+    "classes": 216,
+    "arrowFunctions": 1113,
+    "asyncFunctions": 514,
+    "awaitExpressions": 725,
+    "tryBlocks": 517,
+    "switchStatements": 309,
+    "promiseUsages": 320,
+    "errorHandling": 624,
+    "consoleStatements": 169,
+    "processEnvReferences": 224,
+    "moduleImportExport": 266,
+    "prototypeAccess": 100,
+    "eventPatterns": 139,
+    "stringLiterals20plus": 1993,
+    "copyrightNotices": 92,
+    "spawnExecFork": 442,
+    "webSocketRefs": 268,
+    "nodeBuiltins": 41
+  },
+  "bundleLibrarySignatures": {
+    "react": 115,
+    "ink": 385,
+    "yoga": 12,
+    "zod": 624,
+    "anthropicSDK": 28,
+    "sentry": 3,
+    "treeSitter": 6,
+    "markdown": 55,
+    "sharp_resvg_image": 170,
+    "diff_patch_semver_glob": 341,
+    "commander_yargs": 9
+  },
+  "hookEventCoverage": [
+    {
+      "plugin": "hookify",
+      "events": ["PreToolUse", "PostToolUse", "Stop", "UserPromptSubmit"]
+    },
+    {
+      "plugin": "explanatory-output-style",
+      "events": ["SessionStart"]
+    },
+    {
+      "plugin": "learning-output-style",
+      "events": ["SessionStart"]
+    },
+    {
+      "plugin": "ralph-wiggum",
+      "events": ["Stop"]
+    },
+    {
+      "plugin": "security-guidance",
+      "events": ["PreToolUse"]
+    }
+  ],
+  "hookEventSummary": [
+    { "event": "PreToolUse", "pluginCount": 2, "plugins": ["hookify", "security-guidance"] },
+    { "event": "PostToolUse", "pluginCount": 1, "plugins": ["hookify"] },
+    { "event": "Stop", "pluginCount": 2, "plugins": ["hookify", "ralph-wiggum"] },
+    { "event": "UserPromptSubmit", "pluginCount": 1, "plugins": ["hookify"] },
+    { "event": "SessionStart", "pluginCount": 2, "plugins": ["explanatory-output-style", "learning-output-style"] }
+  ],
+  "workflowMetrics": [
+    { "name": "auto-close-duplicates", "lines": 31, "jobs": 1, "triggers": ["schedule", "workflow_dispatch"], "cron": "0 9 * * *" },
+    { "name": "backfill-duplicate-comments", "lines": 43, "jobs": 1, "triggers": ["workflow_dispatch"], "cron": null },
+    { "name": "claude-dedupe-issues", "lines": 83, "jobs": 1, "triggers": ["issues", "workflow_dispatch"], "cron": null },
+    { "name": "claude-issue-triage", "lines": 38, "jobs": 1, "triggers": ["issues", "issue_comment"], "cron": null },
+    { "name": "claude", "lines": 38, "jobs": 1, "triggers": ["issue_comment", "pull_request_review_comment", "issues", "pull_request_review"], "cron": null },
+    { "name": "issue-lifecycle-comment", "lines": 27, "jobs": 1, "triggers": ["issues"], "cron": null },
+    { "name": "issue-opened-dispatch", "lines": 28, "jobs": 1, "triggers": ["issues"], "cron": null },
+    { "name": "lock-closed-issues", "lines": 92, "jobs": 1, "triggers": ["schedule", "workflow_dispatch"], "cron": "0 14 * * *" },
+    { "name": "log-issue-events", "lines": 39, "jobs": 1, "triggers": ["issues"], "cron": null },
+    { "name": "non-write-users-check", "lines": 47, "jobs": 1, "triggers": ["pull_request"], "cron": null },
+    { "name": "remove-autoclose-label", "lines": 41, "jobs": 1, "triggers": ["issue_comment"], "cron": null },
+    { "name": "sweep", "lines": 31, "jobs": 1, "triggers": ["schedule", "workflow_dispatch"], "cron": "0 10,22 * * *" }
+  ],
+  "scriptMetrics": [
+    { "name": "auto-close-duplicates.ts", "lines": 277, "type": "ts" },
+    { "name": "backfill-duplicate-comments.ts", "lines": 212, "type": "ts" },
+    { "name": "sweep.ts", "lines": 168, "type": "ts" },
+    { "name": "comment-on-duplicates.sh", "lines": 100, "type": "sh" },
+    { "name": "gh.sh", "lines": 96, "type": "sh" },
+    { "name": "edit-issue-labels.sh", "lines": 87, "type": "sh" },
+    { "name": "lifecycle-comment.ts", "lines": 53, "type": "ts" },
+    { "name": "issue-lifecycle.ts", "lines": 38, "type": "ts" }
+  ],
+  "sdkToolsTyping": {
+    "totalLines": 2819,
+    "interfaces": 45,
+    "typeAliases": 6,
+    "unionTypeRefs": 127,
+    "inputTypes": 25,
+    "outputTypes": 20,
+    "toolsWithBothInputOutput": 20,
+    "toolsInputOnly": 5
+  },
+  "markdownDocLengths": [
+    { "file": "CHANGELOG.md", "lines": 2521 },
+    { "file": "plugins/plugin-dev/skills/command-development/references/interactive-commands.md", "lines": 920 },
+    { "file": "plugins/plugin-dev/skills/command-development/references/marketplace-considerations.md", "lines": 904 },
+    { "file": "plugins/plugin-dev/skills/command-development/SKILL.md", "lines": 834 },
+    { "file": "plugins/plugin-dev/skills/plugin-structure/examples/advanced-plugin.md", "lines": 765 },
+    { "file": "plugins/plugin-dev/skills/command-development/references/documentation-patterns.md", "lines": 739 },
+    { "file": "plugins/plugin-dev/skills/command-development/references/advanced-workflows.md", "lines": 722 },
+    { "file": "plugins/plugin-dev/skills/hook-development/SKILL.md", "lines": 712 },
+    { "file": "plugins/plugin-dev/skills/command-development/references/testing-strategies.md", "lines": 702 },
+    { "file": "plugins/plugin-dev/skills/skill-development/SKILL.md", "lines": 637 },
+    { "file": "plugins/plugin-dev/skills/command-development/references/plugin-features-reference.md", "lines": 609 },
+    { "file": "plugins/plugin-dev/skills/plugin-structure/examples/standard-plugin.md", "lines": 587 },
+    { "file": "plugins/plugin-dev/skills/plugin-structure/references/component-patterns.md", "lines": 567 },
+    { "file": "plugins/plugin-dev/skills/command-development/examples/plugin-commands.md", "lines": 557 },
+    { "file": "plugins/plugin-dev/skills/mcp-integration/SKILL.md", "lines": 554 },
+    { "file": "plugins/plugin-dev/skills/plugin-structure/references/manifest-reference.md", "lines": 552 },
+    { "file": "plugins/plugin-dev/skills/mcp-integration/references/authentication.md", "lines": 549 },
+    { "file": "plugins/plugin-dev/skills/plugin-settings/references/parsing-techniques.md", "lines": 549 },
+    { "file": "plugins/plugin-dev/skills/plugin-settings/SKILL.md", "lines": 544 },
+    { "file": "plugins/plugin-dev/skills/mcp-integration/references/server-types.md", "lines": 536 }
+  ],
+  "summary": {
+    "totalRepoFiles": 180,
+    "totalRepoLinesOfCode": 25266,
+    "totalBundleLines": 16369,
+    "totalBundleSizeBytes": 12522312,
+    "totalPackageSizeKB": 57972,
+    "totalPackageSizeBytes": 59363328,
+    "totalVendorSizeBytes": 44171236,
+    "totalPlugins": 13,
+    "totalPluginFiles": 135,
+    "totalPluginLines": 29250,
+    "totalTools": 25,
+    "totalToolCategories": 8,
+    "totalWorkflows": 12,
+    "totalScripts": 8,
+    "totalIssueTemplates": 5,
+    "totalClaudeCommands": 3,
+    "scheduledCrons": 3,
+    "hookEvents": 5,
+    "pluginsWithHooks": 5,
+    "bundleEstimatedFunctions": 943,
+    "bundleEstimatedClasses": 216,
+    "bundleEstimatedArrowFns": 1113,
+    "bundleEstimatedAsyncFns": 514,
+    "sdkToolInterfaces": 45,
+    "sdkToolTypes": 6,
+    "vendorBinaries": 18,
+    "platformsCovered": 6,
+    "repoFileTypes": 11,
+    "openSourceRepoLines": 25266,
+    "closedSourceBundleLines": 16369,
+    "openToClosedRatio": 1.54
+  }
+}
